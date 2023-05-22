@@ -31,5 +31,3 @@ This repository is organized into several sections, each covering different aspe
 9. Security: Understand the basic principles of Linux security, including user permissions, firewalls, and secure shell (SSH) access.
 
 
-## Contribution
-This repository is open to contributions from the community. If you have any suggestions, improvements, or additional resources to share, please feel free to submit pull requests. Together, we can create a valuable resource for Linux beginners.
