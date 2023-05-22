@@ -1,4 +1,4 @@
-# Certainly! Here's an example of a custom footer for a Linux Basics repository:
+# Customer footer :
 
 ## Contributing
 We welcome contributions to enhance the Linux Basics repository! If you have any improvements, suggestions, or additional resources to share, please follow these steps:
